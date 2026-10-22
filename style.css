@@ -53,3 +53,12 @@ a.app:hover strong { color: var(--gold); }
 }
 .btn:hover { border-color: var(--gold); color: var(--gold); }
 footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); }
+
+/* both languages live on each page; lang.js picks one */
+html[data-lang="ru"] [lang="en"], html[data-lang="en"] [lang="ru"] { display: none !important; }
+nav .lang { margin-left: auto; display: flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
+nav .lang button {
+  font: inherit; font-size: 13px; font-weight: 700; letter-spacing: .5px;
+  padding: 2px 12px; border: 0; background: none; color: var(--muted); cursor: pointer;
+}
+html[data-lang="ru"] nav .lang [data-for="ru"], html[data-lang="en"] nav .lang [data-for="en"] { background: var(--gold); color: #12151c; }

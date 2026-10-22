@@ -1,45 +1,78 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en" data-lang="en" data-title-ru="Беги и Стреляй" data-title-en="Squad Rush">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Беги и Стреляй</title>
-<meta name="description" content="Беги и Стреляй — раннер-шутер для iPhone.">
+<title>Squad Rush</title>
+<meta name="description" content="Squad Rush (Беги и Стреляй) — a runner shooter for iPhone.">
 <link rel="icon" href="/favicon.png">
 <link rel="stylesheet" href="/style.css">
+<script src="/lang.js"></script>
 </head>
 <body>
 <main>
   <nav>
-    <a href="/">Все игры</a>
-    <a href="/runandgun/" aria-current="page">Беги и Стреляй</a>
-    <a href="/runandgun/privacy.html">Конфиденциальность</a>
-    <a href="/runandgun/support.html">Поддержка</a>
+    <a href="/"><span lang="ru">Все игры</span><span lang="en">All games</span></a>
+    <a href="/runandgun/" aria-current="page"><span lang="ru">Беги и Стреляй</span><span lang="en">Squad Rush</span></a>
+    <a href="/runandgun/privacy.html"><span lang="ru">Конфиденциальность</span><span lang="en">Privacy</span></a>
+    <a href="/runandgun/support.html"><span lang="ru">Поддержка</span><span lang="en">Support</span></a>
+    <div class="lang"><button data-for="ru" onclick="setLang('ru')">RU</button><button data-for="en" onclick="setLang('en')">EN</button></div>
   </nav>
 
-  <div class="hero">
-    <img src="/runandgun/icon.png" alt="Иконка игры">
-    <div>
-      <h1>Беги и Стреляй</h1>
-      <p class="muted">Раннер-шутер для iPhone</p>
+  <div lang="ru">
+    <div class="hero">
+      <img src="/runandgun/icon.png" alt="Иконка игры">
+      <div>
+        <h1>Беги и Стреляй</h1>
+        <p class="muted">Раннер-шутер для iPhone</p>
+      </div>
+    </div>
+
+    <p>Бегите по дороге, отстреливайте врагов, выбирайте ворота с бонусами и сражайтесь с боссами.
+      Собирайте отряд из сотни бойцов и штурмуйте вражеские базы. Прокачивайте оружие в арсенале,
+      открывайте сундуки и проходите уровень за уровнем.</p>
+
+    <div class="card">
+      <h3>Как играть</h3>
+      <p>Ведите пальцем влево и вправо — герой стреляет сам. Выбирайте выгодные ворота, собирайте монеты и кристаллы, улучшайте урон и скорострельность между забегами.</p>
+    </div>
+    <div class="card">
+      <h3>Прогресс</h3>
+      <p>Игра не требует регистрации. Прогресс хранится на вашем устройстве.</p>
+    </div>
+
+    <div class="links">
+      <a class="btn" href="/runandgun/support.html">Поддержка</a>
+      <a class="btn" href="/runandgun/privacy.html">Политика конфиденциальности</a>
     </div>
   </div>
 
-  <p>Бегите по дороге, отстреливайте врагов, выбирайте ворота с бонусами и сражайтесь с боссами.
-    Прокачивайте оружие в арсенале, открывайте сундуки и проходите уровень за уровнем.</p>
+  <div lang="en">
+    <div class="hero">
+      <img src="/runandgun/icon.png" alt="Game icon">
+      <div>
+        <h1>Squad Rush</h1>
+        <p class="muted">A runner shooter for iPhone</p>
+      </div>
+    </div>
 
-  <div class="card">
-    <h3>Как играть</h3>
-    <p>Ведите пальцем влево и вправо — герой стреляет сам. Выбирайте выгодные ворота, собирайте монеты и кристаллы, улучшайте урон и скорострельность между забегами.</p>
-  </div>
-  <div class="card">
-    <h3>Прогресс</h3>
-    <p>Игра не требует регистрации. Прогресс хранится на вашем устройстве.</p>
-  </div>
+    <p>Run down the road, shoot your way through enemies, pick the right gates and take on bosses.
+      Grow a squad of a hundred soldiers and storm enemy bases. Upgrade your guns in the arsenal,
+      open chests and beat level after level.</p>
 
-  <div class="links">
-    <a class="btn" href="/runandgun/support.html">Поддержка</a>
-    <a class="btn" href="/runandgun/privacy.html">Политика конфиденциальности</a>
+    <div class="card">
+      <h3>How to play</h3>
+      <p>Swipe left and right — your hero shoots on their own. Pick the best gates, collect coins and gems, and upgrade damage and fire rate between runs.</p>
+    </div>
+    <div class="card">
+      <h3>Progress</h3>
+      <p>No sign-up needed. Your progress is stored on your device.</p>
+    </div>
+
+    <div class="links">
+      <a class="btn" href="/runandgun/support.html">Support</a>
+      <a class="btn" href="/runandgun/privacy.html">Privacy Policy</a>
+    </div>
   </div>
 </main>
 </body>

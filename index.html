@@ -1,26 +1,33 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en" data-lang="en" data-title-ru="Игры Alisher667" data-title-en="Alisher667 Games">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Игры Alisher667</title>
+<title>Alisher667 Games</title>
 <link rel="icon" href="/favicon.png">
 <link rel="stylesheet" href="/style.css">
+<script src="/lang.js"></script>
 </head>
 <body>
 <main>
-  <h1>Игры</h1>
-  <p class="muted">Мобильные игры для iPhone.</p>
+  <nav>
+    <div class="lang"><button data-for="ru" onclick="setLang('ru')">RU</button><button data-for="en" onclick="setLang('en')">EN</button></div>
+  </nav>
+
+  <h1><span lang="ru">Игры</span><span lang="en">Games</span></h1>
+  <p class="muted"><span lang="ru">Мобильные игры для iPhone.</span><span lang="en">Mobile games for iPhone.</span></p>
 
   <div class="card">
     <a class="app" href="/runandgun/">
       <img src="/runandgun/icon.png" alt="">
-      <span><strong>Беги и Стреляй</strong><br><span class="muted">Раннер-шутер: беги, собирай оружие, побеждай боссов.</span></span>
+      <span lang="ru"><strong>Беги и Стреляй</strong><br><span class="muted">Раннер-шутер: беги, собирай отряд, побеждай боссов.</span></span>
+      <span lang="en"><strong>Squad Rush</strong><br><span class="muted">Runner shooter: run, grow your squad, beat the bosses.</span></span>
     </a>
   </div>
 
   <footer class="muted">
-    <a href="/runandgun/privacy.html">Конфиденциальность</a> · <a href="/runandgun/support.html">Поддержка</a>
+    <span lang="ru"><a href="/runandgun/privacy.html">Конфиденциальность</a> · <a href="/runandgun/support.html">Поддержка</a></span>
+    <span lang="en"><a href="/runandgun/privacy.html">Privacy</a> · <a href="/runandgun/support.html">Support</a></span>
   </footer>
 </main>
 </body>
