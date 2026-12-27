@@ -1,0 +1,228 @@
+# Squad Rush: Gate Shooter
+
+App Store: https://apps.apple.com/app/id6825822660
+Google Play: https://play.google.com/store/apps/details?id=com.runandgun.game
+Website: https://alisher667.github.io/runandgun/
+
+Squad Rush: Gate Shooter is a free gate runner shooter for iPhone, iPad and Android. You swipe left and right while your hero fires on their own, pick gates that add soldiers or boost your guns, and fight a boss at the end of the level. It plays offline and needs no sign-up.
+
+## Quick facts
+
+- Genre: Gate runner shooter (crowd runner, action, casual)
+- Platforms: iPhone and iPad (iOS 16 or later), Android 7.0 or later
+- Price: Free, with ads and optional in-app purchases
+- Offline: Yes, the game plays without internet
+- Sign-up: Not needed
+- Languages: 33
+- Developer: Alisher Abdrakhmanov
+- Released: November 2026 on the App Store, December 2026 on Google Play
+- Other names: Беги и Стреляй: Отряд (Russian); the name is translated in most languages
+
+## Modes and when they unlock
+
+| Mode | Opens at campaign level | What you do |
+|---|---|---|
+| Campaign | 1 | Run, shoot and pick gates; bosses wait along the way |
+| Base Assault | 3 | Lead a crowd of up to 150 soldiers and destroy the enemy bunker |
+| Siege | 4 | Hold your ground behind sandbags against a crowd, rolling barrels and a giant |
+| Endless Run | 5 | Go as far as you can; after each boss choose a risky road that pays double or a calm one that heals |
+| Mob | 6 | Multiply your crowd through gates and beat giants |
+| Horde | 8 | Gun down the horde; crates hold weapons |
+| Daily Challenge | 12 | Several special rules at once, new every day |
+
+## How gates work
+
+- Gates change one thing at a time: damage, fire rate, soldiers or health. Blue ones help, red ones hurt.
+- Shoot a gate as you approach and its number grows. Keep firing at a red gate and it can turn into a blue one.
+- In Base Assault and Mob, × gates multiply the whole crowd, so take them when the crowd is already big.
+
+## Guns
+
+| Gun | Opens for sale at level | How it fires |
+|---|---|---|
+| Pistol | 1 | Single shots; free from the start |
+| Uzi | 3 | Fast bursts of 4 |
+| Shotgun | 6 | 4 pellets in a spread; good against shields |
+| Rifle | 10 | Bursts of 3 with high damage |
+| Minigun | 15 | Constant fire from 2 barrels |
+| Plasma gun | 28 | Bursts of 3 from 2 barrels |
+| Laser | 40 | Bursts of 6 from 3 barrels |
+
+Armor opens at the same levels, from a jacket to power armor. Coins raise a gun's level; blueprints from chests add stars, and each star raises the level cap by 5.
+
+## Special enemies
+
+- Gunner (from level 12): fires from a distance; step off the red line
+- Bomber (16): explodes on death; don't let it get close
+- Drone (22): dives at you; shoot it down early
+- Splitter (26): breaks into two
+- Shield bearer (32): the shield soaks bullets; a shotgun or a grenade breaks it
+- Dasher (36): lunges when close
+- Carrier (42): releases runners when it dies; finish it from afar
+- Medic (46): heals neighbors; kill it first
+
+## Themed bosses
+
+- Scorpion: spits a fan of shots; stand between the lines
+- Ice boss: sends an ice wall; find the gap
+- Shadow: vanishes and jumps; wait until it reappears
+- Hive: releases drones; shoot them down
+- Bastion: hides behind a shield; break it or throw a grenade
+
+## Tips
+
+- Don't let enemies slip past: every one that gets through makes the boss stronger.
+- When you buy a new gun, the upgrades of the old one count towards it, so it's safe to switch.
+- In the Endless Run, combine perks: piercing with crit, or fire with ricochet, evolve into a stronger perk.
+- Check the free chests, daily quests and login reward before you spend gems.
+
+## FAQ
+
+### What is Squad Rush: Gate Shooter?
+
+A free mobile runner shooter by Alisher Abdrakhmanov. The hero runs and shoots automatically; you steer, choose between gates, grow a squad and beat bosses. In Russian the game is called «Беги и Стреляй: Отряд».
+
+### Where can I download it?
+
+On the App Store for iPhone and iPad (app ID 6825822660) and on Google Play for Android (package com.runandgun.game). There is no official PC or browser version.
+
+### Is it free?
+
+Yes. The game is free to download and play. It shows ads and offers optional in-app purchases; the “No Ads” purchase removes the ads between levels.
+
+### Can I play offline?
+
+Yes. The game plays without an internet connection. Leaderboards, friends, cloud saves, ads and purchases need a connection.
+
+### Are the gates and barrels from the ads really in the game?
+
+Yes. Math gates with +, − and × are the core of the game, and Siege mode is a stand-and-defend fight against a crowd and rolling barrels. These are regular gameplay, not a mini-game.
+
+### How big can the squad get?
+
+In the campaign up to 6 soldiers run with the hero. In Base Assault you lead a crowd of up to 150.
+
+### Which modes are there?
+
+Campaign, Base Assault, Siege, Endless Run, Mob, Horde and a Daily Challenge. They open as you progress through the campaign, up to level 12.
+
+### Can I move my progress between iPhone and Android?
+
+Yes. In the game open Settings → Account, get a code on the old phone and enter it on the new one. The code works for 24 hours.
+
+### Is it the same as other games called Squad Rush?
+
+No. Several unrelated games use similar names. This one is “Squad Rush: Gate Shooter” by Alisher Abdrakhmanov, available only on the App Store and Google Play.
+
+# Беги и Стреляй: Отряд
+
+«Беги и Стреляй: Отряд» (Squad Rush: Gate Shooter) — бесплатный раннер-шутер с воротами для iPhone, iPad и Android. Ведёте пальцем влево-вправо, герой стреляет сам. Ворота добавляют бойцов или усиливают оружие, а в конце уровня ждёт босс. Играть можно без интернета и без регистрации.
+
+## Коротко об игре
+
+- Жанр: Раннер-шутер с воротами (экшен, казуальная)
+- Платформы: iPhone и iPad (iOS 16 и новее), Android 7.0 и новее
+- Цена: Бесплатно, есть реклама и необязательные покупки
+- Без интернета: Да, играть можно офлайн
+- Регистрация: Не нужна
+- Языков: 33
+- Разработчик: Alisher Abdrakhmanov
+- Вышла: Ноябрь 2026 в App Store, декабрь 2026 в Google Play
+- Другое название: Squad Rush: Gate Shooter (на английском)
+
+## Режимы и когда они открываются
+
+| Режим | С уровня кампании | Что делать |
+|---|---|---|
+| Кампания | 1 | Бежать, стрелять, выбирать ворота; по пути ждут боссы |
+| Штурм баз | 3 | Вести толпу до 150 бойцов и разрушить вражеский бункер |
+| Осада | 4 | Стоять за мешками против толпы, катящихся бочек и гиганта |
+| Бесконечный забег | 5 | Бежать как можно дальше; после босса выбрать опасный путь с двойной наградой или спокойный с лечением |
+| Толпа | 6 | Умножать толпу воротами и побеждать гигантов |
+| Орда | 8 | Отстреливать орду; в ящиках лежит оружие |
+| Испытание дня | 12 | Несколько особых правил сразу, каждый день новые |
+
+## Как работают ворота
+
+- Ворота меняют что-то одно: урон, темп огня, число бойцов или здоровье. Синие помогают, красные отнимают.
+- Стреляйте по воротам на подходе, и число на них растёт. Красные ворота так можно превратить в синие.
+- В штурме баз и в «Толпе» ворота с × умножают всю толпу, поэтому выгоднее брать их, когда толпа уже большая.
+
+## Оружие
+
+| Оружие | Продаётся с уровня | Как стреляет |
+|---|---|---|
+| Пистолет | 1 | Одиночными; есть сразу |
+| Узи | 3 | Быстрые очереди по 4 |
+| Дробовик | 6 | 4 дробины веером; хорош против щитов |
+| Автомат | 10 | Очереди по 3 с высоким уроном |
+| Пулемёт | 15 | Непрерывно из 2 стволов |
+| Плазмаган | 28 | Очереди по 3 из 2 стволов |
+| Лазер | 40 | Очереди по 6 из 3 стволов |
+
+Броня открывается на тех же уровнях, от куртки до силового доспеха. За монеты растёт уровень оружия, а чертежи из сундуков дают звёзды: каждая поднимает предел на 5 уровней.
+
+## Особые враги
+
+- Стрелок (с 12 уровня): стреляет издали; уходите с красной линии
+- Подрывник (16): взрывается при смерти; не подпускайте близко
+- Дрон (22): пикирует; сбивайте на подлёте
+- Делящийся (26): распадается на двоих
+- Щитоносец (32): щит держит пули; его ломают дробовик и граната
+- Рывок (36): бросается вперёд вблизи
+- Носитель (42): после смерти выпускает бегунов; добивайте издали
+- Лекарь (46): лечит соседей; убивайте первым
+
+## Тематические боссы
+
+- Скорпион: плюётся веером; стойте между линиями
+- Ледяной босс: пускает ледяную стену; ищите проход
+- Тень: исчезает и прыгает; ждите, пока проявится
+- Улей: выпускает дронов; сбивайте их
+- Бастион: прячется за щитом; сбейте щит или бросьте гранату
+
+## Советы
+
+- Не пропускайте врагов: каждый прорвавшийся усиливает босса.
+- При покупке нового оружия улучшения старого засчитываются, поэтому менять его не страшно.
+- В бесконечном забеге сочетайте перки: пробитие с критом или поджог с рикошетом сливаются в более сильный перк.
+- Прежде чем тратить кристаллы, проверьте бесплатные сундуки, задания дня и награду за вход.
+
+## Вопросы и ответы
+
+### Что за игра «Беги и Стреляй: Отряд»?
+
+Бесплатный мобильный раннер-шутер разработчика Alisher Abdrakhmanov. Герой бежит и стреляет сам, а вы ведёте его, выбираете ворота, собираете отряд и побеждаете боссов. На английском игра называется Squad Rush: Gate Shooter.
+
+### Где скачать?
+
+В App Store для iPhone и iPad (ID 6825822660) и в Google Play для Android (пакет com.runandgun.game). Официальной версии для компьютера или браузера нет.
+
+### Игра бесплатная?
+
+Да, скачать и играть можно бесплатно. В игре есть реклама и необязательные покупки; покупка «Без рекламы» убирает рекламу между уровнями.
+
+### Можно играть без интернета?
+
+Да. Интернет нужен только для рейтингов, друзей, облачного сохранения, рекламы и покупок.
+
+### Ворота и бочки из рекламы есть в самой игре?
+
+Да. Ворота с +, − и × — основа игры, а в режиме «Осада» отряд стоит в обороне против толпы и катящихся бочек. Это обычные уровни, а не мини-игра.
+
+### Какого размера бывает отряд?
+
+В кампании с героем бегут до 6 бойцов. В штурме баз вы ведёте толпу до 150 бойцов.
+
+### Какие есть режимы?
+
+Кампания, штурм баз, осада, бесконечный забег, толпа, орда и испытание дня. Они открываются по ходу кампании, последний — на 12 уровне.
+
+### Можно перенести прогресс с iPhone на Android?
+
+Да, и обратно тоже. В игре откройте «Настройки → Аккаунт», получите код на старом телефоне и введите его на новом. Код действует 24 часа.
+
+### Это та же игра, что и другие Squad Rush?
+
+Нет. Похожие названия есть у нескольких чужих игр. Эта — Squad Rush: Gate Shooter («Беги и Стреляй: Отряд») разработчика Alisher Abdrakhmanov, она есть только в App Store и Google Play.
+

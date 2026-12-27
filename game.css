@@ -1,0 +1,14 @@
+/* game pages made by ios/Tools/site/build.py */
+h3 { font-size: 17px; margin: 22px 0 4px; }
+.btn.store { background: var(--gold); color: #12151c; border-color: var(--gold); }
+.btn.store:hover { color: #12151c; background: #ffd76b; }
+.shots { display: flex; gap: 12px; overflow-x: auto; margin: 24px 0; padding-bottom: 8px; scroll-snap-type: x proximity; }
+.shots img { width: 200px; height: auto; border-radius: 14px; flex: none; scroll-snap-align: start; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 16px; }
+th, td { text-align: start; vertical-align: top; padding: 9px 12px 9px 0; border-bottom: 1px solid var(--line); }
+thead th, .facts th { color: var(--muted); font-weight: 600; }
+nav .sw { margin-left: auto; color: var(--gold); }
+.langs { font-size: 15px; line-height: 2; }
+.langs a { color: var(--muted); text-decoration: none; }
+.langs a:hover, .langs a[aria-current] { color: var(--gold); }

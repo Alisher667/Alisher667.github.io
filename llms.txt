@@ -1,0 +1,54 @@
+# Squad Rush: Gate Shooter
+
+> Squad Rush: Gate Shooter is a free gate runner shooter for iPhone, iPad and Android. You swipe left and right while your hero fires on their own, pick gates that add soldiers or boost your guns, and fight a boss at the end of the level. It plays offline and needs no sign-up. In Russian the game is called «Беги и Стреляй: Отряд». Developer: Alisher Abdrakhmanov.
+
+- App Store: https://apps.apple.com/app/id6825822660
+- Google Play: https://play.google.com/store/apps/details?id=com.runandgun.game
+- Not related to other games named "Squad Rush"; there is no official PC or browser version.
+
+## Pages
+
+- [About the game and FAQ](https://alisher667.github.io/runandgun/): what it is, platforms, price, offline play, questions and answers
+- [Game guide](https://alisher667.github.io/runandgun/guide.html): modes and unlock levels, guns, gates, enemies, bosses, tips
+- [Об игре, вопросы и ответы](https://alisher667.github.io/runandgun/ru/): the same in Russian
+- [Гид по игре](https://alisher667.github.io/runandgun/ru/guide.html): the guide in Russian
+- [Support](https://alisher667.github.io/runandgun/support.html): purchases, moving progress, refunds
+- [Full text for language models](https://alisher667.github.io/llms-full.txt)
+
+## Optional
+
+- [Privacy Policy](https://alisher667.github.io/runandgun/privacy.html)
+- [Terms of Use](https://alisher667.github.io/runandgun/terms.html)
+- [Deutsch](https://alisher667.github.io/runandgun/de/): Renn & Baller: Squad Rush
+- [Français](https://alisher667.github.io/runandgun/fr/): Cours et Tire : Squad Rush
+- [Español (España)](https://alisher667.github.io/runandgun/es-ES/): Corre y Dispara: Squad Rush
+- [Español](https://alisher667.github.io/runandgun/es/): Corre y Dispara: Squad Rush
+- [Português (Brasil)](https://alisher667.github.io/runandgun/pt-BR/): Corre e Atira: Squad Rush
+- [Português (Portugal)](https://alisher667.github.io/runandgun/pt-PT/): Corre e Atira: Squad Rush
+- [Italiano](https://alisher667.github.io/runandgun/it/): Corri e Spara: Squad Rush
+- [Nederlands](https://alisher667.github.io/runandgun/nl/): Ren en Schiet: Squad Rush
+- [日本語](https://alisher667.github.io/runandgun/ja/): 走って撃て: Squad Rush
+- [한국어](https://alisher667.github.io/runandgun/ko/): 달리고 쏴라: Squad Rush
+- [Türkçe](https://alisher667.github.io/runandgun/tr/): Koş ve Ateş Et: Squad Rush
+- [Dansk](https://alisher667.github.io/runandgun/da/): Løb og Skyd: Squad Rush
+- [Svenska](https://alisher667.github.io/runandgun/sv/): Spring och Skjut: Squad Rush
+- [Norsk bokmål](https://alisher667.github.io/runandgun/nb/): Løp og Skyt: Squad Rush
+- [Suomi](https://alisher667.github.io/runandgun/fi/): Juokse ja Ammu: Squad Rush
+- [Polski](https://alisher667.github.io/runandgun/pl/): Biegnij i Strzelaj: Squad Rush
+- [Čeština](https://alisher667.github.io/runandgun/cs/): Běž a Střílej: Squad Rush
+- [Slovenčina](https://alisher667.github.io/runandgun/sk/): Bež a Strieľaj: Squad Rush
+- [Українська](https://alisher667.github.io/runandgun/uk/): Біжи й Стріляй: Squad Rush
+- [Hrvatski](https://alisher667.github.io/runandgun/hr/): Trči i Pucaj: Squad Rush
+- [Română](https://alisher667.github.io/runandgun/ro/): Fugi și Trage: Squad Rush
+- [Magyar](https://alisher667.github.io/runandgun/hu/): Fuss és Lőj: Squad Rush
+- [Ελληνικά](https://alisher667.github.io/runandgun/el/): Τρέξε & Ρίξε: Squad Rush
+- [Català](https://alisher667.github.io/runandgun/ca/): Corre i Dispara: Squad Rush
+- [हिन्दी](https://alisher667.github.io/runandgun/hi/): भागो और दागो: Squad Rush
+- [ไทย](https://alisher667.github.io/runandgun/th/): วิ่งแล้วยิง: Squad Rush
+- [Tiếng Việt](https://alisher667.github.io/runandgun/vi/): Chạy và Bắn: Squad Rush
+- [Bahasa Indonesia](https://alisher667.github.io/runandgun/id/): Lari & Tembak: Squad Rush
+- [Bahasa Melayu](https://alisher667.github.io/runandgun/ms/): Lari & Tembak: Squad Rush
+- [简体中文](https://alisher667.github.io/runandgun/zh-Hans/): 边跑边打: Squad Rush
+- [繁體中文](https://alisher667.github.io/runandgun/zh-Hant/): 邊跑邊打: Squad Rush
+- [العربية](https://alisher667.github.io/runandgun/ar/): اركض وأطلق النار: Squad Rush
+- [עברית](https://alisher667.github.io/runandgun/he/): רצים ויורים: Squad Rush
