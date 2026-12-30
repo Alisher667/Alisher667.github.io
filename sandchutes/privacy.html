@@ -47,6 +47,17 @@
       Сервер размещён у Railway (США). Данные хранятся, пока вы не удалите аккаунт
       (см. <a href="#delete">раздел 7</a>). Играть можно и без сети.</p>
 
+    <p><strong>Google Analytics и Firebase Crashlytics.</strong> Чтобы видеть, как играют в игру и почему она сбоит, мы также используем сервисы Google (Google LLC): Google Analytics для Firebase и Firebase Crashlytics. Они получают:</p>
+    <ul>
+      <li>игровые события: запуски и время в игре, экраны и нажатия, ходы, итоги уровней, подсказки, просмотр рекламы, настройки игры;</li>
+      <li>покупки: товар, цена и валюта;</li>
+      <li>технические данные: модель устройства, версия системы и игры, язык, примерное местоположение по IP-адресу (страна, город);</li>
+      <li>отчёты о сбоях: место в программе, где произошла ошибка, состояние устройства и последние события перед ней.</li>
+    </ul>
+    <p>Данные связаны со случайным номером установки, а не с вашим именем, почтой, Apple ID или аккаунтом Google. Рекламный идентификатор в Google Analytics не передаётся, и для подбора рекламы эти данные не используются. Чтобы Google перестал получать новые данные, удалите игру. О данных, которые уже собраны, напишите через <a href="/sandchutes/support.html">страницу поддержки</a>.</p>
+    <p>Как Google использует данные: <a href="https://policies.google.com/technologies/partner-sites?hl=ru">policies.google.com/technologies/partner-sites</a>; о сборе данных в Firebase:
+      <a href="https://firebase.google.com/support/privacy?hl=ru">firebase.google.com/support/privacy</a>.</p>
+
     <h2>3. Покупки</h2>
     <p>Покупки внутри игры обрабатывает Apple (App Store) на iPhone или Google Play на Android.
       Мы не получаем и не храним данные вашей банковской карты.</p>
@@ -85,7 +96,8 @@
 
     <h2 id="delete">7. Как удалить аккаунт и данные</h2>
     <p><strong>В игре:</strong> «Настройки → Удалить аккаунт на сервере» и подтвердите. Аккаунт и все игровые события
-      на нашем сервере удаляются сразу и безвозвратно. Записи о покупках остаются без привязки к вам — они нужны
+      на нашем сервере удаляются сразу и безвозвратно.
+      Случайный номер в Google Analytics при этом сбрасывается, и новые события с прежними уже не связаны. Записи о покупках остаются без привязки к вам — они нужны
       для учёта платежей. Прогресс на самом устройстве останется. Если вы продолжите играть, сервер создаст
       новый анонимный аккаунт, не связанный с прежним.</p>
     <p><strong>Без игры:</strong> аккаунт анонимный, и по имени или почте мы его не найдём, поэтому удобнее удалить его
@@ -127,6 +139,17 @@
       The server is hosted by Railway (USA). The data is kept until you delete the account
       (see <a href="#delete">section 7</a>). You can also play offline.</p>
 
+    <p><strong>Google Analytics and Firebase Crashlytics.</strong> To see how the game is played and why it fails, we also use services by Google (Google LLC): Google Analytics for Firebase and Firebase Crashlytics. They receive:</p>
+    <ul>
+      <li>game events: launches and play time, screens and taps, moves, level results, hints, ad views, game settings;</li>
+      <li>purchases: the item, price and currency;</li>
+      <li>technical data: device model, system and game version, language, approximate location based on the IP address (country, city);</li>
+      <li>crash reports: the place in the program where the error happened, the state of the device and the last events before it.</li>
+    </ul>
+    <p>This data is linked to a random installation number, not to your name, email, Apple ID or Google account. The advertising ID is not sent to Google Analytics, and this data is not used to choose ads. To stop new data from being sent to Google, delete the game. For data that has already been collected, contact us through the <a href="/sandchutes/support.html">support page</a>.</p>
+    <p>How Google uses data: <a href="https://policies.google.com/technologies/partner-sites?hl=en">policies.google.com/technologies/partner-sites</a>; data collection in Firebase:
+      <a href="https://firebase.google.com/support/privacy?hl=en">firebase.google.com/support/privacy</a>.</p>
+
     <h2>3. Purchases</h2>
     <p>In-app purchases are processed by Apple (App Store) on iPhone or Google Play on Android.
       We never receive or store your payment card details.</p>
@@ -163,7 +186,8 @@
 
     <h2 id="delete">7. How to delete your account and data</h2>
     <p><strong>In the game:</strong> Settings → Delete account on the server, then confirm. The account and all game events
-      on our server are deleted immediately and permanently. Purchase records are kept without any link to you, as they are
+      on our server are deleted immediately and permanently.
+      The random number in Google Analytics is reset at the same time, so new events are not linked to the earlier ones. Purchase records are kept without any link to you, as they are
       needed for payment accounting. Progress on the device itself stays. If you keep playing, the server creates
       a new anonymous account that isn't linked to the old one.</p>
     <p><strong>Without the game:</strong> the account is anonymous, so we can't find it by name or email; it's easiest to delete it
