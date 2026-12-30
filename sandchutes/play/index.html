@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sand Chutes</title>
+<meta name="description" content="A friend challenges you. Can you do better?">
+<meta property="og:title" content="Sand Chutes: a friend challenges you">
+<meta property="og:description" content="Can you solve this level in fewer moves?">
+<meta property="og:image" content="https://alisher667.github.io/sandchutes/play/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.png">
+<style>
+body{margin:0;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:24px;box-sizing:border-box;background:linear-gradient(#7ccbe8,#fdf1d3 62%,#edbe72);color:#1f3a56;font:600 18px/1.4 ui-rounded,system-ui,sans-serif;text-align:center}
+img{width:120px;height:120px;border-radius:27px}h1{font-size:28px;margin:0;font-weight:900}p{margin:0;max-width:340px}
+a{display:block;width:100%;max-width:320px;box-sizing:border-box;padding:16px;border-radius:16px;background:#fff;color:#1f3a56;text-decoration:none;font-weight:800;box-shadow:0 4px 0 #bfd3de}
+#go{background:#1c8049;color:#fff;box-shadow:0 4px 0 #115c32}[hidden]{display:none}small{font-size:15px;max-width:320px}
+</style>
+</head>
+<body>
+<img src="icon.png" alt="Sand Chutes">
+<h1 id="title">Sand Chutes</h1>
+<p id="text"></p>
+<a id="go" hidden></a>
+<small id="note"></small>
+<a id="ios" href="https://apps.apple.com/app/id6853816136">App Store</a>
+<a id="android" href="https://play.google.com/store/apps/details?id=app.sandchutes.game&amp;referrer=utm_source%3Dchallenge%26utm_medium%3Dlink">Google Play</a>
+<script>
+var T={"el":{"in":"Ένας φίλος σε προκαλεί","level":"Επίπεδο {1}, κινήσεις: {2}. Μπορείς καλύτερα;","daily":"Γρίφος ημέρας, κινήσεις: {1}. Μπορείς καλύτερα;","go":"Αποδοχή","note":"Δεν έχεις ακόμα το παιχνίδι; Εγκατάστησέ το και άνοιξε ξανά αυτόν τον σύνδεσμο."},"sv":{"in":"En vän utmanar dig","level":"Nivå {1}, drag: {2}. Kan du göra det bättre?","daily":"Dagens pussel, drag: {1}. Kan du göra det bättre?","go":"Anta","note":"Har du inte spelet än? Installera det och öppna länken igen."},"pl":{"in":"Znajomy rzuca ci wyzwanie","level":"Poziom {1}, ruchy: {2}. Potrafisz lepiej?","daily":"Zadanie dnia, ruchy: {1}. Potrafisz lepiej?","go":"Przyjmij","note":"Nie masz jeszcze gry? Zainstaluj ją i otwórz ten link ponownie."},"ja":{"in":"友だちからの挑戦","level":"レベル{1}を{2}手でクリア。もっとうまくできる？","daily":"今日のパズルを{1}手でクリア。もっとうまくできる？","go":"受ける","note":"ゲームをまだお持ちでない方は、インストールしてからもう一度このリンクを開いてください。"},"hi":{"in":"दोस्त ने आपको चुनौती दी है","level":"लेवल {1}, चालें: {2}। क्या आप इससे बेहतर कर सकते हैं?","daily":"आज की पहेली, चालें: {1}। क्या आप इससे बेहतर कर सकते हैं?","go":"स्वीकार करें","note":"अभी गेम नहीं है? इसे इंस्टॉल करें, फिर यह लिंक दोबारा खोलें।"},"en":{"in":"A friend challenges you","level":"Level {1}, moves: {2}. Can you do better?","daily":"Daily puzzle, moves: {1}. Can you do better?","go":"Accept","note":"No game yet? Install it, then open this link again."},"ru":{"in":"Друг бросает вызов","level":"Уровень {1}, ходов: {2}. Сможешь лучше?","daily":"Задание дня, ходов: {1}. Сможешь лучше?","go":"Принять","note":"Ещё нет игры? Установите её и откройте эту ссылку снова."},"fr":{"in":"Un ami te lance un défi","level":"Niveau {1}, coups : {2}. Tu peux faire mieux ?","daily":"Défi du jour, coups : {1}. Tu peux faire mieux ?","go":"Accepter","note":"Pas encore le jeu ? Installe-le, puis rouvre ce lien."},"ms":{"in":"Seorang rakan mencabar anda","level":"Tahap {1}, langkah: {2}. Boleh buat lebih baik?","daily":"Teka-teki harian, langkah: {1}. Boleh buat lebih baik?","go":"Terima","note":"Belum ada permainan ini? Pasang, kemudian buka pautan ini sekali lagi."},"tr":{"in":"Bir arkadaşın sana meydan okuyor","level":"Seviye {1}, hamle: {2}. Daha iyisini yapabilir misin?","daily":"Günün bulmacası, hamle: {1}. Daha iyisini yapabilir misin?","go":"Kabul et","note":"Oyun henüz yok mu? Yükle ve bu bağlantıyı yeniden aç."},"ar":{"in":"صديق يتحداك","level":"المستوى {1}، الحركات: {2}. هل يمكنك أفضل من ذلك؟","daily":"لغز اليوم، الحركات: {1}. هل يمكنك أفضل من ذلك؟","go":"قبول","note":"ليست لديك اللعبة بعد؟ ثبّتها ثم افتح هذا الرابط مرة أخرى."},"vi":{"in":"Một người bạn thách đấu bạn","level":"Cấp {1}, số lượt: {2}. Bạn làm tốt hơn được không?","daily":"Câu đố hôm nay, số lượt: {1}. Bạn làm tốt hơn được không?","go":"Chấp nhận","note":"Chưa có trò chơi? Hãy cài đặt rồi mở lại liên kết này."},"nl":{"in":"Een vriend daagt je uit","level":"Level {1}, zetten: {2}. Kun jij het beter?","daily":"Puzzel van de dag, zetten: {1}. Kun jij het beter?","go":"Aannemen","note":"Heb je het spel nog niet? Installeer het en open deze link opnieuw."},"uk":{"in":"Друг кидає виклик","level":"Рівень {1}, ходів: {2}. Зможеш краще?","daily":"Завдання дня, ходів: {1}. Зможеш краще?","go":"Прийняти","note":"Ще немає гри? Установіть її та відкрийте це посилання знову."},"nb":{"in":"En venn utfordrer deg","level":"Nivå {1}, trekk: {2}. Klarer du det bedre?","daily":"Dagens oppgave, trekk: {1}. Klarer du det bedre?","go":"Godta","note":"Har du ikke spillet ennå? Installer det og åpne lenken på nytt."},"cs":{"in":"Kamarád tě vyzývá","level":"Úroveň {1}, tahy: {2}. Zvládneš to líp?","daily":"Denní úkol, tahy: {1}. Zvládneš to líp?","go":"Přijmout","note":"Ještě nemáš hru? Nainstaluj ji a otevři tento odkaz znovu."},"th":{"in":"เพื่อนท้าคุณ","level":"ด่าน {1} จำนวนตา: {2} คุณทำได้ดีกว่านี้ไหม","daily":"ปริศนาประจำวัน จำนวนตา: {1} คุณทำได้ดีกว่านี้ไหม","go":"รับคำท้า","note":"ยังไม่มีเกมใช่ไหม ติดตั้งแล้วเปิดลิงก์นี้อีกครั้ง"},"ca":{"in":"Un amic et repta","level":"Nivell {1}, moviments: {2}. Ho pots fer millor?","daily":"Repte del dia, moviments: {1}. Ho pots fer millor?","go":"Accepta","note":"Encara no tens el joc? Instal·la’l i torna a obrir aquest enllaç."},"fi":{"in":"Kaveri haastaa sinut","level":"Taso {1}, siirrot: {2}. Pystytkö parempaan?","daily":"Päivän pulma, siirrot: {1}. Pystytkö parempaan?","go":"Hyväksy","note":"Eikö sinulla ole vielä peliä? Asenna se ja avaa tämä linkki uudelleen."},"da":{"in":"En ven udfordrer dig","level":"Niveau {1}, træk: {2}. Kan du gøre det bedre?","daily":"Dagens opgave, træk: {1}. Kan du gøre det bedre?","go":"Tag imod","note":"Har du ikke spillet endnu? Installer det, og åbn linket igen."},"hu":{"in":"Egy barátod kihív","level":"{1}. szint, lépések: {2}. Tudsz jobbat?","daily":"Napi feladvány, lépések: {1}. Tudsz jobbat?","go":"Elfogadom","note":"Még nincs meg a játék? Telepítsd, majd nyisd meg újra ezt a linket."},"ko":{"in":"친구의 도전장","level":"레벨 {1}, 이동 횟수: {2}. 더 잘할 수 있어?","daily":"오늘의 퍼즐, 이동 횟수: {1}. 더 잘할 수 있어?","go":"받아들이기","note":"아직 게임이 없나요? 설치한 뒤 이 링크를 다시 여세요."},"es":{"in":"Un amigo te reta","level":"Nivel {1}, movimientos: {2}. ¿Puedes hacerlo mejor?","daily":"Reto del día, movimientos: {1}. ¿Puedes hacerlo mejor?","go":"Aceptar","note":"¿Aún no tienes el juego? Instálalo y vuelve a abrir este enlace."},"zh-Hans":{"in":"好友向你发起挑战","level":"第 {1} 关，步数：{2}。你能更好吗？","daily":"每日谜题，步数：{1}。你能更好吗？","go":"接受","note":"还没有游戏？安装后再次打开此链接。"},"sk":{"in":"Kamarát ťa vyzýva","level":"Úroveň {1}, ťahy: {2}. Zvládneš to lepšie?","daily":"Denná úloha, ťahy: {1}. Zvládneš to lepšie?","go":"Prijať","note":"Ešte nemáš hru? Nainštaluj ju a otvor tento odkaz znova."},"ro":{"in":"Un prieten te provoacă","level":"Nivelul {1}, mutări: {2}. Poți mai bine?","daily":"Provocarea zilei, mutări: {1}. Poți mai bine?","go":"Acceptă","note":"Nu ai încă jocul? Instalează-l și deschide din nou acest link."},"id":{"in":"Seorang teman menantangmu","level":"Level {1}, langkah: {2}. Bisa lebih baik?","daily":"Teka-teki harian, langkah: {1}. Bisa lebih baik?","go":"Terima","note":"Belum punya gamenya? Instal, lalu buka tautan ini lagi."},"zh-Hant":{"in":"好友向你發起挑戰","level":"第 {1} 關，步數：{2}。你能更好嗎？","daily":"每日謎題，步數：{1}。你能更好嗎？","go":"接受","note":"還沒有遊戲？安裝後再次開啟此連結。"},"pt":{"in":"Um amigo desafiou você","level":"Nível {1}, jogadas: {2}. Consegue fazer melhor?","daily":"Desafio do dia, jogadas: {1}. Consegue fazer melhor?","go":"Aceitar","note":"Ainda não tem o jogo? Instale e abra este link de novo."},"hr":{"in":"Prijatelj te izaziva","level":"Razina {1}, potezi: {2}. Možeš li bolje?","daily":"Dnevni zadatak, potezi: {1}. Možeš li bolje?","go":"Prihvati","note":"Još nemaš igru? Instaliraj je i ponovno otvori ovu poveznicu."},"he":{"in":"חבר מאתגר אותך","level":"שלב {1}, מהלכים: {2}. אפשר יותר טוב?","daily":"החידה היומית, מהלכים: {1}. אפשר יותר טוב?","go":"קבלת האתגר","note":"עדיין אין לך את המשחק? יש להתקין אותו ולפתוח שוב את הקישור."},"it":{"in":"Un amico ti sfida","level":"Livello {1}, mosse: {2}. Sai fare di meglio?","daily":"Sfida del giorno, mosse: {1}. Sai fare di meglio?","go":"Accetta","note":"Non hai ancora il gioco? Installalo e riapri questo link."},"de":{"in":"Ein Freund fordert dich heraus","level":"Level {1}, Züge: {2}. Schaffst du es besser?","daily":"Tagesrätsel, Züge: {1}. Schaffst du es besser?","go":"Annehmen","note":"Noch kein Spiel? Installiere es und öffne diesen Link noch einmal."}};
+function pick(){
+  for(var l of navigator.languages||[navigator.language||'en']){
+    l=l.toLowerCase();
+    if(l.startsWith('zh'))return /hant|tw|hk|mo/.test(l)?'zh-Hant':'zh-Hans';
+    l=l.split('-')[0];l={no:'nb',iw:'he','in':'id'}[l]||l;
+    if(T[l])return l;
+  }
+  return 'en';
+}
+var $=function(id){return document.getElementById(id)},lang=pick(),t=T[lang],q=new URLSearchParams(location.search);
+var level=+q.get('l'),moves=+q.get('m'),DAILY=2e9,daily=level>=DAILY;
+var ok=Number.isInteger(level)&&Number.isInteger(moves)&&level>0&&(level<=1e6||daily&&level<=DAILY+1e5)&&moves>0&&moves<1000;
+document.documentElement.lang=lang;document.documentElement.dir=/^(ar|he)$/.test(lang)?'rtl':'ltr';
+var ua=navigator.userAgent,android=/android/i.test(ua),ios=/iphone|ipad|ipod/i.test(ua)||/macintosh/i.test(ua)&&navigator.maxTouchPoints>1;
+if(ok){
+  $('title').textContent=t['in'];
+  $('text').textContent=daily?t.daily.replace('{1}',moves):t.level.replace('{1}',level).replace('{2}',moves);
+  if(android||ios){
+    $('go').hidden=false;$('go').textContent=t.go;$('note').textContent=t.note;
+    var to='play?l='+level+'&m='+moves;
+    $('go').href=android?'intent://'+to+'#Intent;scheme=sandchutes;package=app.sandchutes.game;S.browser_fallback_url='+encodeURIComponent($('android').href)+';end':'sandchutes://'+to;
+  }
+}
+if(ios)$('android').hidden=true;
+if(android)$('ios').hidden=true;
+</script>
+</body>
+</html>
